@@ -14,6 +14,6 @@ namespace User.Management.Service.Domain.Entities
         public string City { get; set; } = string.Empty;
         public string State { get; set; } = string.Empty;
         public int PostalCode { get; set; }
-        public UserProfile? UserProfile { get; set; }
+        public UserProfile? UserProfile { get; set;}
     }
 }

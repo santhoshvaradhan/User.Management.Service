@@ -13,8 +13,11 @@ namespace User.Management.Service.Domain.Entities
         public Guid UserId { get; set; }
         public string? UserName { get; set; }
         public string? Email { get; set; }
-        public long MobileNumber {  get; set; }
+        public long PhoneNumber {  get; set; }
         public byte[]? UserProfileImage { get; set; }
+        public bool IsActive { get; set; }
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+        public DateTime LastUpdatedAt { get; set; }
         public Address? Address { get; set; }
 
     }

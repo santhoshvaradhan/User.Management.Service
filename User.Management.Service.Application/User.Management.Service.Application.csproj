@@ -7,10 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Service.Contract\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\User.Management.Service.Domain\User.Management.Service.Domain.csproj" />
   </ItemGroup>
 

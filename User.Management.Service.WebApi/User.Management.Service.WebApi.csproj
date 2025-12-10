@@ -11,10 +11,12 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" />
     <PackageReference Include="Swashbuckle.AspNetCore" />
+	  <PackageReference Include="Microsoft.EntityFrameworkCore.Design" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\User.Management.Service.Application\User.Management.Service.Application.csproj" />
+    <ProjectReference Include="..\User.Management.Service.Infrastructure.Persistence\User.Management.Service.Infrastructure.Persistence.csproj" />
   </ItemGroup>
 
 </Project>

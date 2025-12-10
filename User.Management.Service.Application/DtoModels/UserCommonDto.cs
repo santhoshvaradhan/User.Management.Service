@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace User.Management.Service.Application.DtoModels
 {
-    public class FirstTimeUpdateDto
+    public class UserCommonDto
     {
         public Guid UserId { get; set; }
         public string? Name { get; set; }
